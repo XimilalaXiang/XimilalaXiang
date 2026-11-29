@@ -1,9 +1,10 @@
-<h1 align="center">Hi, I'm Xiang / Ximilala 👋</h1>
+<div align="center">
 
-<p align="center">
-  <a href="https://ximilala.com">Blog</a> ·
-  <a href="https://github.com/XimilalaXiang/DeLive">DeLive</a>
-</p>
+# Hi, I'm Xiang / Ximilala 👋
+
+[Blog](https://ximilala.com) · [DeLive](https://github.com/XimilalaXiang/DeLive)
+
+</div>
 
 ---
 
